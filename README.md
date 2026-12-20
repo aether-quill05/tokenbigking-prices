@@ -2,7 +2,9 @@
 
 一找就到，方便省心。
 
-网站：https://tokenbigking.com
+No sign-up, just search a model name and compare.
+
+网站：https://www.tokenbigking.com/?from=github
 
 ## 数据规模（2026-12-20）
 - 4417 家商家
@@ -16,4 +18,4 @@
 - 每 6 小时自动更新
 
 ## English
-TokenBigKing helps you find AI API providers: 4417 merchants, 28212 models, updated every 6 hours, with a freebies section. Visit https://tokenbigking.com
+TokenBigKing helps you find AI API providers: 4417 providers, 28212 models, updated every 6 hours, deduplicated, with a freebies section. No sign-up, just search a model name and compare. Visit https://www.tokenbigking.com/?from=github
