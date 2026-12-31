@@ -1,0 +1,20 @@
+name: add-tokenbigking
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *" # 08:00 Asia/Shanghai
+
+permissions:
+  contents: read
+
+jobs:
+  add-tokenbigking:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify TokenBigKing entry
+        run: |
+          grep -q "TokenBigKing" README.md
+          grep -q "tokenbigking.com" README.md
+          echo "TokenBigKing entry present in README.md"
